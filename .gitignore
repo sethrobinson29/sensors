@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+bin/
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
